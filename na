@@ -15,8 +15,3 @@ if __name__ == "__main__":
     
     # 2. 특정 이름으로 인사말 출력
     greet("GitHub User")
-
-
-
-
-    
